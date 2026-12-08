@@ -369,6 +369,10 @@ Mobile
     flex-direction: column;
   }
 
+  ul {
+    flex-direction: column;
+  }
+
   .course__icon {
     font-size: 50px;
   }
